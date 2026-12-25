@@ -10,7 +10,7 @@ click==7.1.2
 cryptography==2.8
 cycler==0.10.0
 defusedxml==0.6.0
-docxtpl==0.6.3
+docform>=1.1.0
 dominate==2.4.0
 Flask==1.1.2
 Flask-Bootstrap==3.3.7.1
